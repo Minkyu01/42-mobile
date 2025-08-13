@@ -1,0 +1,16 @@
+{
+  "name": "rn-expo-workspace",
+  "private": true,
+  "workspaces": [
+    "ex00",
+    "ex01",
+    "ex02",
+    "ex03"
+  ],
+  "scripts": {
+    "start:ex00": "npm run start:tunnel --workspace ex00",
+    "start:ex01": "npm run start:tunnel --workspace ex01",
+    "start:ex02": "npm run start:tunnel --workspace ex02",
+    "start:ex03": "npm run start:tunnel --workspace ex03"
+  }
+}
